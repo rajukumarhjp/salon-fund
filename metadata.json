@@ -1,0 +1,5 @@
+{
+  "name": "ZenSalon - Salon Management System",
+  "description": "A comprehensive salon management system to handle appointments, customers, inventory, finances, and reports. This application features a license-based system to unlock premium features, including AI-powered revenue prediction.",
+  "requestFramePermissions": []
+}
